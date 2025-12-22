@@ -1,9 +1,18 @@
+#aqui é a "lista" onde todos os itens serao adicionados, removidos e listados. 
 carrinho = []
-
+#aqui ele lista todos os produtos e mostra a quantidade de produtos que possuem no carrinho por meio do len.
 def list_produto():
    for produto in carrinho:
       print(produto)
-
+   if len(carrinho) == 0:
+      print("O carrinho está vazio.")
+   else:
+      print("Produtos no carrinho:")
+      for produto in carrinho:
+         print(produto)
+      print(f"Quantidade total de produtos: {len(carrinho)}")
+   
+#aqui ele remove o produto adicionado anteriormente.
 def remove_produto():
   produto_remove = input("Escreva o produto que voce deseja remover:")
   carrinho.remove(produto_remove)
@@ -11,7 +20,7 @@ def remove_produto():
     print("Produto removido com sucesso!")
   else:
     print("Este produto não existe")
-
+#aqui ele adiciona o produto ao carrinho por meio do carrinho.append(produto_add).
 def add_produto():
   produto_add = input("Digite o produto a ser adicionado:")
   carrinho.append(produto_add)
@@ -20,7 +29,7 @@ def add_produto():
   else:
     print("Produto não adicionado")
   
-
+#aqui ele repete o menu para que o usuario possa armazenar diversas variaveis.
 while True:
    print("-------Bem-Vindo(a) a rede de supermercados Arco Mix--------")
    print ("MENU DE LISTA DE COMPRAS")
@@ -28,7 +37,8 @@ while True:
    print ("2. remover produto da lista")
    print ("3. Listar todos os produtos")
    print ("4. Sair")
-
+   
+#aqui são todos os e se, (if e elif) que servem para decidir o que o programa fara apos o usuario digitar um valor armazenado a variavel que contem um input
    menu = int(input("Digite o numero da opcao:"))
    if menu == 1:
       add_produto()
@@ -39,27 +49,5 @@ while True:
    elif menu == 4:
       print("Você saiu do app Arco Mix")
       break
+ 
   
-   
-
-      
-      
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
-
-
